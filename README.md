@@ -5,6 +5,7 @@ A project repository for airplane.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `airplane.py`
 - `furry/`
 - `fury/`
